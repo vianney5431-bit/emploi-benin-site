@@ -1,24 +1,4 @@
 {
-  "b3f76a89f4438a50": {
-    "id": "b3f76a89f4438a50",
-    "titre": "En savoir plus",
-    "organisation": "ONG (voir annonce)",
-    "lien": "https://www.pageshumanitaires.com/recrutements-1/coordinateur-des-programmes-tchad-h-f",
-    "date_publication": "2026-10-31",
-    "localisation": "Afrique / International",
-    "categorie": "emploi",
-    "source": "PagesHumanitaires"
-  },
-  "be0850c8fd214968": {
-    "id": "be0850c8fd214968",
-    "titre": "En savoir plus",
-    "organisation": "ONG (voir annonce)",
-    "lien": "https://www.pageshumanitaires.com/recrutements-1/lead-conservation-pilot-northeastern-central-african-republic",
-    "date_publication": "2026-10-31",
-    "localisation": "Afrique / International",
-    "categorie": "emploi",
-    "source": "PagesHumanitaires"
-  },
   "2b7b8f1ff13370f8": {
     "id": "2b7b8f1ff13370f8",
     "titre": "En savoir plus",
@@ -134,7 +114,7 @@
     "titre": "Stage Pro Bénévole (Chargé de Production)- Cotonou",
     "organisation": "Voir annonce",
     "lien": "https://www.emploibenin.com/offre-emploi-benin/stage-pro-benevole-charge-production-cotonou-470285",
-    "date_publication": "2026-12-17",
+    "date_publication": "2026-12-30",
     "localisation": "Bénin",
     "categorie": "emploi",
     "source": "EmploiBenin.com"
@@ -144,7 +124,7 @@
     "titre": "ANGULAR Developer (M/F)",
     "organisation": "Voir annonce",
     "lien": "https://www.emploibenin.com/offre-emploi-benin/angular-developer-mf-243511",
-    "date_publication": "2026-12-17",
+    "date_publication": "2026-12-30",
     "localisation": "Bénin",
     "categorie": "emploi",
     "source": "EmploiBenin.com"
@@ -404,7 +384,7 @@
     "titre": "Stagiaire Chargée de Développement Commercial- St Michel, Cotonou",
     "organisation": "Voir annonce",
     "lien": "https://www.emploibenin.com/offre-emploi-benin/stagiaire-chargee-developpement-commercial-st-michel-cotonou-377502",
-    "date_publication": "2026-12-17",
+    "date_publication": "2026-12-30",
     "localisation": "Bénin",
     "categorie": "emploi",
     "source": "EmploiBenin.com"
@@ -444,7 +424,7 @@
     "titre": "Aide-Ménagère- Akpakpa et Environ",
     "organisation": "Voir annonce",
     "lien": "https://www.emploibenin.com/offre-emploi-benin/aide-menagere-akpakpa-environ-479049",
-    "date_publication": "2026-12-17",
+    "date_publication": "2026-12-30",
     "localisation": "Bénin",
     "categorie": "emploi",
     "source": "EmploiBenin.com"
@@ -455,6 +435,56 @@
     "organisation": "Voir annonce",
     "lien": "https://www.emploibenin.com/offre-emploi-benin/responsable-gestion-immobiliere-cotonou-484663",
     "date_publication": "2026-12-17",
+    "localisation": "Bénin",
+    "categorie": "emploi",
+    "source": "EmploiBenin.com"
+  },
+  "e3902c95ade94cc9": {
+    "id": "e3902c95ade94cc9",
+    "titre": "Agent de Sécurité – Surveillance et Contrôle- Cotonou",
+    "organisation": "Voir annonce",
+    "lien": "https://www.emploibenin.com/offre-emploi-benin/agent-securite-surveillance-controle-cotonou-524585",
+    "date_publication": "2026-12-30",
+    "localisation": "Bénin",
+    "categorie": "emploi",
+    "source": "EmploiBenin.com"
+  },
+  "9e8c7e6bc1954b89": {
+    "id": "9e8c7e6bc1954b89",
+    "titre": "Coursier- Cotonou",
+    "organisation": "Voir annonce",
+    "lien": "https://www.emploibenin.com/offre-emploi-benin/coursier-cotonou-521014",
+    "date_publication": "2026-12-30",
+    "localisation": "Bénin",
+    "categorie": "emploi",
+    "source": "EmploiBenin.com"
+  },
+  "f6ce23dbe2ecff0f": {
+    "id": "f6ce23dbe2ecff0f",
+    "titre": "Comptable- Akpakpa Cotonou",
+    "organisation": "Voir annonce",
+    "lien": "https://www.emploibenin.com/offre-emploi-benin/comptable-akpakpa-cotonou-485991",
+    "date_publication": "2026-12-30",
+    "localisation": "Bénin",
+    "categorie": "emploi",
+    "source": "EmploiBenin.com"
+  },
+  "01fc48c70eae434b": {
+    "id": "01fc48c70eae434b",
+    "titre": "Head Of Quality Assurance And Standards – Bénin Cottontex SA- Cotonou",
+    "organisation": "Voir annonce",
+    "lien": "https://www.emploibenin.com/offre-emploi-benin/head-of-quality-assurance-and-standards-benin-cottontex-sa-cotonou-500079",
+    "date_publication": "2026-12-30",
+    "localisation": "Bénin",
+    "categorie": "emploi",
+    "source": "EmploiBenin.com"
+  },
+  "bf6f86d9976faca8": {
+    "id": "bf6f86d9976faca8",
+    "titre": "Ingénieur Travaux- Cotonou",
+    "organisation": "Voir annonce",
+    "lien": "https://www.emploibenin.com/offre-emploi-benin/ingenieur-travaux-cotonou-503870",
+    "date_publication": "2026-12-30",
     "localisation": "Bénin",
     "categorie": "emploi",
     "source": "EmploiBenin.com"
